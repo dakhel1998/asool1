@@ -1,0 +1,15 @@
+services:
+  asool:
+    build:
+      context: .
+      target: production
+    image: asool:latest
+    container_name: asool
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      TRUST_PROXY: "true"
+      FORCE_HTTPS: "false"

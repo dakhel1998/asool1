@@ -1,0 +1,6 @@
+{
+  "name": "Asset",
+  "description": "Asset management system with multi-language RTL/LTR support, asset tracking, handovers, signatures, maintenance, warranties, licenses, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
